@@ -1,0 +1,20 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background: #f2f2f2;
+}
+
+.toolbar {
+    margin: 20px;
+}
+
+canvas {
+    background: white;
+    border: 2px solid black;
+    cursor: crosshair;
+}
+
+select, button {
+    padding: 8px;
+    margin: 10px;
+}
